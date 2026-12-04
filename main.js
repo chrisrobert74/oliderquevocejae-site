@@ -123,59 +123,18 @@
     if (bad) { form.elements[bad].setAttribute("aria-invalid", "true"); form.elements[bad].focus(); showErr(bad === "nome" ? "Informe seu nome." : bad === "email" ? "Confira o e-mail digitado." : "Informe o WhatsApp com DDD."); return; }
     if (!form.elements.ok.checked) { showErr("Marque a caixa de concordância para continuar."); form.elements.ok.focus(); return; }
 
-        
-btn.disabled = true;
-btn.textContent = "Enviando…";
-
-var pdfUrl = lang === "pt" ? S.SAMPLE_PT : S.SAMPLE_EN;
-
-fetch(S.SUPABASE_URL + "/rest/v1/sample_leads", {
-  method: "POST",
-  headers: {
-    "Content-Type": "application/json",
-    "apikey": S.SUPABASE_KEY,
-    "Prefer": "return=minimal"
-  },
-  body: JSON.stringify({
-    name: nome,
-    email: email,
-    whatsapp: whats,
-    language: lang
-  })
-})
-.then(function (response) {
-  if (!response.ok) {
-    return response.text().then(function (message) {
-      throw new Error("Erro Supabase (" + response.status + "): " + message);
-    });
-  }
-
-  // Só libera o capítulo após confirmação do Supabase.
-  var pdf = $("#dlPdf");
-
-  pdf.href = pdfUrl;
-  pdf.target = "_blank";
-  pdf.rel = "noopener noreferrer";
-
-  pdf.textContent = lang === "pt"
-    ? "Baixar o Capítulo 1 (PDF)"
-    : "Download Chapter 1 (PDF)";
-
-  $("#leadForm").hidden = true;
-  $("#leadDone").hidden = false;
-
-  form.reset();
-})
-.catch(function (error) {
-  console.error("[Supabase] Falha ao cadastrar lead:", error);
-
-  showErr(
-    "Não foi possível registrar seus dados. " +
-    "Confira sua conexão e tente novamente."
-  );
-})
-.finally(function () {
-  btn.disabled = false;
-  btn.textContent = "Liberar o capítulo";
-});
-
+    btn.disabled = true; btn.textContent = "Enviando…";
+    fetch(S.SUPABASE_URL + "/rest/v1/sample_leads", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: S.SUPABASE_KEY, Authorization: "Bearer " + S.SUPABASE_KEY, Prefer: "return=minimal" },
+      body: JSON.stringify({ name: nome, email: email, whatsapp: whats, language: lang })
+    }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      var pdf = $("#dlPdf"); pdf.href = lang === "pt" ? S.SAMPLE_PT : S.SAMPLE_EN;
+      pdf.textContent = lang === "pt" ? "Baixar o Capítulo 1 (PDF)" : "Download Chapter 1 (PDF)";
+      $("#leadForm").hidden = true; $("#leadDone").hidden = false; form.reset();
+    }).catch(function () {
+      showErr("Não conseguimos enviar agora. Tente de novo em instantes.");
+    }).then(function () { btn.disabled = false; btn.textContent = "Liberar o capítulo"; });
+  });
+})();
