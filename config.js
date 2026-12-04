@@ -4,17 +4,17 @@
    ============================================================ */
 window.SITE = {
   /* Checkout Greenn (e-book). ⚠ SUBSTITUA pelos links reais de checkout. */
-  LINK_PT: "https://payfast.greenn.com.br/seu-link-pt",
-  LINK_EN: "https://payfast.greenn.com.br/seu-link-en",
+  LINK_PT: "https://payfast.greenn.com.br/208690/offer/Wusk9Y?b_id_1=utk8uf8&b_offer_1=2nBWlC",
+  LINK_EN: "https://payfast.greenn.com.br/209096/offer/2nBWlC?b_id_1=7t2rq2h&b_offer_1=Wusk9Y",
 
   /* Livro impresso (Uiclap) */
-  LINK_PRINT: "https://uiclap.bio/chrisdepaula",
+  LINK_PRINT: "https://loja.uiclap.com/titulo/ua223212",
 
   /* Opcional: deixe "" para esconder */
-  WHATSAPP: "",          /* só números com DDI+DDD, ex.: 5511999999999 */
+  WHATSAPP: "5511999042585",          /* só números com DDI+DDD, ex.: 5511999999999 */
   WHATSAPP_MSG: "Olá, Chris! Vim pela página do livro O Líder que Você Já É.",
-  CONTACT_EMAIL: "",     /* e-mail para pedidos de privacidade (LGPD) */
-  LINKEDIN: "",          /* URL do seu perfil */
+  CONTACT_EMAIL: "chrisdepaula74@gmail.com",     /* e-mail para pedidos de privacidade (LGPD) */
+  LINKEDIN: "https://www.linkedin.com/in/chrisdepaula",          /* URL do seu perfil */
 
   /* Foto do autor (mesma URL do projeto original) */
   AUTHOR_PHOTO: "https://storage.googleapis.com/images.uiclap.com/bio/402781.jpg",
