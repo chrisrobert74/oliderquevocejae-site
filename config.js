@@ -25,7 +25,7 @@ window.SITE = {
 
   /* Onde os leads são gravados (tabela sample_leads, só inserção). Chave pública (publishable). */
   SUPABASE_URL: "https://c--95a7b8af-ce5b-4156-814f-4e0f8a94ae86-prod.lovable.cloud",
-  SUPABASE_KEY: "sb_publishable_ERNV4D3pyJecZwm03kx2XA_9qzCulJm",
+  SUPABASE_KEY: "sb_publishable_-uPHK3rkULhtVnIwlxSjcA_yuNDq62_",
 
   /* Oferta */
   PRICE: "R$ 29,90",
