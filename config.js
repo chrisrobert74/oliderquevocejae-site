@@ -24,7 +24,7 @@ window.SITE = {
   SAMPLE_EN: "https://qtpeqmeovvhdfmkxuith.supabase.co/storage/v1/object/public/ebooks/chapter-1-the-leader-you-already-are.pdf",
 
   /* Onde os leads são gravados (tabela sample_leads, só inserção). Chave pública (publishable). */
-  SUPABASE_URL: "https://c--95a7b8af-ce5b-4156-814f-4e0f8a94ae86-prod.lovable.cloud",
+  SUPABASE_URL: "https://qtpeqmeovvhdfmkxuith.supabase.co",
   SUPABASE_KEY: "sb_publishable_-uPHK3rkULhtVnIwlxSjcA_yuNDq62_",
 
   /* Oferta */
