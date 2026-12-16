@@ -2,381 +2,214 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="O Líder que Você Já É, de Chris de Paula — Método C.R.E.S.C.E.R. para liderar pessoas sem adoecer você e sua equipe. Capítulo 1 gratuito.">
+<link rel="icon" href="favicon.ico">
 <title>O Líder que Você Já É — Chris de Paula</title>
-<meta name="description" content="Liderança humanizada com Neurociência, PNL, Hermenêutica e o Método C.R.E.S.C.E.R. E-book + 2 bônus por R$ 29,90. Leia o Capítulo 1 grátis.">
-<meta name="theme-color" content="#FAF6EE">
-<link rel="canonical" href="https://oliderquevocejae.com.br/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="O Líder que Você Já É — Chris de Paula">
-<meta property="og:description" content="Transforme sua consciência, desenvolva pessoas e construa equipes de alta performance.">
-<meta property="og:image" content="https://oliderquevocejae.com.br/assets/capa-pt.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,600&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- ============ BARRA DE LANÇAMENTO ============ -->
-<div class="topbar" role="region" aria-label="Oferta de lançamento">
-  <div class="wrap topbar__in">
-    <p><b>Edição de lançamento</b><span class="hide-s"> · E-book + 2 bônus exclusivos por <strong data-price></strong></span>
-      <span class="timer" id="timer" aria-live="off">15:00</span></p>
-    <div class="lang" role="group" aria-label="Idioma">
-      <button type="button" class="is-on" aria-pressed="true">PT</button>
-      <button type="button" id="goEN" aria-pressed="false">EN</button>
+
+
+
+<header class="hero" id="topo">
+  <img class="hero-img" id="heroImg" src="assets/hero-arvore.webp" alt="Equipe de executivos sob uma árvore majestosa ao nascer do sol, olhando para a copa iluminada">
+  <div class="hero-shade"></div>
+  <div class="wrap nav">
+    <a class="brand" href="#topo"><small>O método C.R.E.S.C.E.R.</small>O Líder que Você Já É</a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#metodo">O método</a>
+      <a href="#livro">O livro</a>
+      <a href="#autor">O autor</a>
+      <a href="#edicoes">Edições</a><button type="button" id="goEN" class="lang-btn" aria-label="English edition">EN</button>
+      <button type="button" class="btn btn-gold" data-open-lead>Capítulo 1 grátis</button>
+    </nav>
+  </div>
+  <div class="wrap hero-body">
+    <div class="hero-copy">
+      <p class="eyebrow">Chris de Paula · Liderança humanizada</p>
+      <h1>O líder que você <em>já é</em></h1>
+      <p class="hero-sub">Transforme sua consciência, desenvolva pessoas e construa equipes de alta performance — sem precisar agir como um chefe autoritário.</p>
+      <div class="hero-ctas">
+        <button type="button" class="btn btn-gold" data-open-lead>Ler o Capítulo 1 grátis</button>
+        <a class="btn btn-ghost" href="#metodo">Conhecer o método ↓</a>
+      </div>
     </div>
   </div>
-</div>
-
-<!-- ============ NAVEGAÇÃO ============ -->
-<header class="nav" id="nav">
-  <div class="wrap nav__in">
-    <a href="#topo" class="brand" aria-label="Chris de Paula — início">
-      <span class="brand__mark" aria-hidden="true">C</span>
-      <span>Chris de Paula<small>Liderança &amp; Desenvolvimento</small></span>
-    </a>
-    <nav class="nav__links" aria-label="Seções">
-      <a href="#metodo">Método</a>
-      <a href="#autor">Autor</a>
-      <a href="#edicoes">Edições</a>
-      <a href="#faq">Dúvidas</a>
-    </nav>
-    <button type="button" class="btn btn--ghost btn--sm" data-open-lead>Capítulo 1 grátis</button>
+  <div class="wrap hero-facts">
+    <div><b>14</b><span>capítulos</span></div>
+    <div><b>7</b><span>dimensões do método</span></div>
+    <div><b>30 dias</b><span>de plano prático</span></div>
+    <div><b>+2</b><span>bônus de ferramentas</span></div>
   </div>
+  <div class="scroll-hint">Role para crescer</div>
 </header>
 
-<main id="topo">
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
 
-<!-- ============ HERO ============ -->
-<section class="hero">
-  <div class="hero__bg" aria-hidden="true">
-    <img class="hero__img" src="assets/arvore-hero.jpg" alt="" width="1920" height="1080" fetchpriority="high">
-    <span class="hero__veil"></span>
-    <span class="hero__leaves"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+<section class="story">
+  <div class="wrap story-grid">
+    <div class="reveal">
+      <p class="eyebrow">Você conhece essa sensação?</p>
+      <h2 class="big-quote" style="margin:.7rem 0 1.2rem">Você tinha o crachá, a sala e o orçamento. Mas a equipe só <em>obedecia</em> — não estava engajada.</h2>
+      <p>Você foi promovido porque executava bem. Agora, seu resultado depende de desenvolver outras pessoas — e ninguém te entregou esse manual.</p>
+      <p>Este livro nasceu dessa travessia: sair do comando pela autoridade e construir influência real, com neurociência, PNL e hermenêutica traduzidas para a prática do dia a dia.</p>
+    </div>
+    <ul class="pain-list reveal">
+      <li><b>Obediência não é engajamento</b><span>Quando o time só cumpre ordens, a energia morre — e o resultado vira refém da sua presença.</span></li>
+      <li><b>Conversas difíceis adiadas</b><span>Feedback que não acontece vira ruído, retrabalho e desgaste silencioso.</span></li>
+      <li><b>Resultado à custa de pessoas</b><span>Meta batida com equipe esgotada não se sustenta. Existe um caminho em que os dois crescem juntos.</span></li>
+    </ul>
   </div>
-  <div class="wrap hero__grid">
-    <div class="hero__copy reveal">
-      <p class="eyebrow">Liderança humanizada · Neurociência · PNL · Hermenêutica</p>
-      <h1>Você foi promovido a líder. <em>Mas alguém ensinou a liderar pessoas sem adoecer você e sua equipe?</em></h1>
-      <p class="lead">Assumir um cargo é só o ponto de partida. Unimos <strong>Neurociência, PNL, Hermenêutica e Física Quântica</strong> ao <strong>Método C.R.E.S.C.E.R.</strong> para construir confiança, conduzir conversas difíceis e entregar resultados sem precisar agir como um chefe autoritário.</p>
-      <div class="cta-row">
-        <a href="#edicoes" class="btn btn--gold"><span>Quero o e-book completo · <span data-price></span></span> <i aria-hidden="true">↗</i></a>
-        <button type="button" class="btn btn--line" data-open-lead>Ler o Capítulo 1 grátis</button>
+</section>
+
+<section class="method" id="metodo">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">O Método C.R.E.S.C.E.R.</p>
+      <h2>Sete dimensões, uma árvore só</h2>
+      <p>Toque em cada letra em volta da copa e descubra o que ela cultiva em você e na sua equipe.</p>
+    </div>
+    <div class="method-grid">
+      <div class="tree-stage reveal" id="treeStage">
+        <div class="tree-frame"><img src="assets/arvore-metodo.webp" alt="Árvore luminosa de copa ampla e raízes fortes, símbolo do Método C.R.E.S.C.E.R."></div>
+        <div class="orbit-ring"></div>
       </div>
-      <ul class="stats">
-        <li><b>14</b><span>capítulos com casos ilustrativos e exercícios</span></li>
-        <li><b>30</b><span>dias do plano da teoria ao hábito</span></li>
-        <li><b>+2</b><span>bônus de ferramentas práticas</span></li>
+      <div class="reveal">
+        <article class="method-card" id="methodCard" data-letter="C" aria-live="polite">
+          <div id="methodInner">
+            <p class="step" id="mStep">Dimensão 1 de 7</p>
+            <h3 id="mTitle">Consciência</h3>
+            <p id="mText"></p>
+          </div>
+          <div class="acronym" id="acronym" aria-hidden="true"></div>
+          <div class="method-nav">
+            <button class="arrow" id="mPrev" type="button" aria-label="Dimensão anterior">←</button>
+            <div class="dots" id="mDots"></div>
+            <button class="arrow" id="mNext" type="button" aria-label="Próxima dimensão">→</button>
+          </div>
+        </article>
+        <p class="hint">Raiz, tronco e copa: cada dimensão sustenta a seguinte — até o resultado aparecer como fruto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="livro">
+  <div class="wrap book-grid">
+    <div class="book-stage reveal" id="bookStage">
+      <div class="book-obj" id="bookObj"><img src="assets/capa-pt.jpg" alt="Capa do livro O Líder que Você Já É, de Chris de Paula"></div>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Dentro do livro</p>
+      <h2 class="serif" style="font-size:clamp(2.1rem,5vw,3.3rem);margin:.6rem 0 1rem">Um mapa completo para liderar pessoas de verdade</h2>
+      <p style="color:var(--muted);font-size:1.1rem;margin:0">Da consciência de quem você é ao resultado sustentável da equipe — com ferramentas que você aplica na segunda-feira de manhã.</p>
+      <ul class="inside">
+        <li><b>14 capítulos</b><span>em 5 partes, do autoconhecimento à alta performance coletiva</span></li>
+        <li><b>Plano de 30 dias</b><span>passo a passo para transformar leitura em prática com o seu time</span></li>
+        <li><b>Bônus 1</b><span>Checklist prático das 7 dimensões do Método C.R.E.S.C.E.R.</span></li>
+        <li><b>Bônus 2</b><span>Guia de bolso para conversas difíceis, baseado em PNL</span></li>
       </ul>
     </div>
+  </div>
+</section>
 
-    <div class="hero__book reveal" data-tilt>
-      <div class="book">
-        <div class="book__glow" aria-hidden="true"></div>
-        <div class="book__obj">
-          <img class="book__cover" src="assets/capa-pt.jpg" width="500" height="750" alt="Capa do livro O Líder que Você Já É, de Chris de Paula" fetchpriority="high">
-          <span class="book__spine" aria-hidden="true"></span>
-          <span class="book__pages" aria-hidden="true"></span>
-        </div>
-      </div>
-      <p class="book__cap">Edição digital &amp; impressa · <b>PT-BR</b> · <b>English</b></p>
+<section class="author" id="autor">
+  <div class="wrap author-grid">
+    <div class="author-photo reveal"><img src="assets/autor.jpg" alt="Chris de Paula, autor de O Líder que Você Já É"></div>
+    <div class="reveal">
+      <p class="eyebrow">Sobre o autor</p>
+      <h2>Chris de Paula</h2>
+      <p>Promovido a gerente pelo mérito técnico, Chris descobriu do jeito difícil que autoridade formal não gera influência: sua primeira equipe cumpria ordens, mas não estava engajada.</p>
+      <p>Da busca por outro jeito de liderar nasceu o Método C.R.E.S.C.E.R. — uma forma humanizada de desenvolver pessoas e entregar resultados sem abrir mão de nenhum dos dois.</p>
+      <p class="sig">“O líder que você procura já mora em você.”</p>
     </div>
   </div>
 </section>
 
-<!-- ============ FAIXA ============ -->
-<div class="ribbon" aria-hidden="true">
-  <div class="ribbon__track">
-    <span>Liderança humanizada</span><span>Neurociência aplicada</span><span>PNL</span><span>Hermenêutica</span><span>Física quântica como metáfora</span><span>Método C.R.E.S.C.E.R.</span>
-    <span>Liderança humanizada</span><span>Neurociência aplicada</span><span>PNL</span><span>Hermenêutica</span><span>Física quântica como metáfora</span><span>Método C.R.E.S.C.E.R.</span>
-  </div>
-</div>
-
-<!-- ============ DIAGNÓSTICO ============ -->
-<section class="sec" id="cenario">
+<section id="edicoes">
   <div class="wrap">
-    <div class="sec__head reveal">
-      <p class="eyebrow">O cenário real</p>
-      <h2>Por que tantos profissionais brilhantes <em>travam</em> quando viram líderes?</h2>
+    <div class="sec-head reveal">
+      <p class="eyebrow">Escolha sua edição</p>
+      <h2>Comece a crescer hoje</h2>
+      <p>E-book em português ou inglês, ou o livro impresso entregue em todo o Brasil.</p>
     </div>
-    <div class="grid3">
-      <article class="card pain reveal">
-        <span class="pain__n">01</span>
-        <h3>A armadilha da operação</h3>
-        <p>Você foi promovido porque executava bem. Agora, seu resultado depende de desenvolver outras pessoas, mas ninguém te entregou esse manual.</p>
+    <div class="ed-grid">
+      <article class="ed featured reveal">
+        <span class="tag">Mais escolhido · oferta <span id="timer">15:00</span></span>
+        <img src="assets/capa-pt.jpg" alt="Capa do e-book em português">
+        <h3>E-book + 2 bônus</h3>
+        <p>PDF e EPUB para ler onde quiser, com o Checklist das 7 Dimensões e o Guia de Bolso para Conversas Difíceis.</p>
+        <div class="price"><s data-price-from></s><b data-price></b><small>acesso imediato · garantia de 7 dias</small></div>
+        <a class="btn btn-gold" href="#" data-link="LINK_PT" target="_blank" rel="noopener">Quero o e-book</a>
       </article>
-      <article class="card pain reveal">
-        <span class="pain__n">02</span>
-        <h3>O pêndulo entre dureza e omissão</h3>
-        <p>O medo constante de cobrar e soar tóxico ou de ser permissivo demais, perder o respeito e acabar centralizando tudo.</p>
+      <article class="ed reveal" id="edicao-en">
+        <span class="tag">English edition</span>
+        <img src="assets/capa-en.jpg" alt="Cover of The Leader You Already Are">
+        <h3>The Leader You Already Are</h3>
+        <p>The complete English edition, with both bonus tools translated for your team.</p>
+        <div class="price"><b>R$ 24,90</b><small>e-book · instant access</small></div>
+        <a class="btn btn-navy" href="#" data-link="LINK_EN" target="_blank" rel="noopener">Get the e-book</a>
       </article>
-      <article class="card pain reveal">
-        <span class="pain__n">03</span>
-        <h3>Conversas difíceis adiadas</h3>
-        <p>Falta de método para dar feedbacks delicados, corrigir rotas e alinhar expectativas sem gerar clima defensivo na equipe.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ DIFERENCIAL ============ -->
-<section class="sec sec--alt" id="diferencial">
-  <div class="wrap">
-    <div class="sec__head reveal">
-      <p class="eyebrow">O diferencial da obra</p>
-      <h2>Não é mais um manual genérico de RH. É <em>ciência com humanidade</em>.</h2>
-      <p class="sub">Quatro lentes que o autor combina em um único método e usadas com honestidade: a física quântica e o hermetismo entram como metáforas, a PNL como caixa de ferramentas experimental.</p>
-    </div>
-    <div class="grid4" id="pillars">
-      <button type="button" class="pillar reveal" aria-expanded="false">
-        <span class="pillar__ico" aria-hidden="true">
-          <svg viewBox="0 0 48 48"><path d="M24 6c-7 0-12 5-12 11 0 3 1 5 3 7-2 1-4 3-4 6 0 5 5 8 10 8h6c5 0 10-3 10-8 0-3-2-5-4-6 2-2 3-4 3-7 0-6-5-11-12-11Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M24 12v26M17 20h14M17 28h14" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
-        </span>
-        <h3>Neurociência aplicada</h3>
-        <p>Como o cérebro reage à segurança psicológica e ao medo — e o que isso muda na sua forma de liderar.</p>
-      </button>
-      <button type="button" class="pillar reveal" aria-expanded="false">
-        <span class="pillar__ico" aria-hidden="true">
-          <svg viewBox="0 0 48 48"><path d="M8 12h32v20H26l-8 7v-7H8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15 20h18M15 25h11" stroke="currentColor" stroke-width="1.6"/></svg>
-        </span>
-        <h3>PNL — Programação Neurolinguística</h3>
-        <p>Comunicação assertiva, rapport e escuta ativa para conduzir conversas que aproximam em vez de afastar.</p>
-      </button>
-      <button type="button" class="pillar reveal" aria-expanded="false">
-        <span class="pillar__ico" aria-hidden="true">
-          <svg viewBox="0 0 48 48"><path d="M10 8h22l6 6v26H10Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 20h16M16 26h16M16 32h9" stroke="currentColor" stroke-width="1.6"/><circle cx="33" cy="33" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-        </span>
-        <h3>Hermenêutica</h3>
-        <p>A arte de interpretar contextos, comportamentos e o que não é dito, antes de reagir.</p>
-      </button>
-      <button type="button" class="pillar reveal" aria-expanded="false">
-        <span class="pillar__ico" aria-hidden="true">
-          <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="4" fill="currentColor"/><ellipse cx="24" cy="24" rx="17" ry="7" fill="none" stroke="currentColor" stroke-width="1.6"/><ellipse cx="24" cy="24" rx="17" ry="7" transform="rotate(60 24 24)" fill="none" stroke="currentColor" stroke-width="1.6"/><ellipse cx="24" cy="24" rx="17" ry="7" transform="rotate(120 24 24)" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-        </span>
-        <h3>Física quântica &amp; liderança</h3>
-        <p>Consciência, intencionalidade e o impacto invisível do líder no ambiente: como metáfora de trabalho.</p>
-      </button>
-    </div>
-  </div>
-</section>
-
-<!-- ============ MÉTODO ============ -->
-<section class="sec" id="metodo">
-  <div class="wrap method">
-    <div class="method__copy reveal">
-      <p class="eyebrow">O método</p>
-      <h2>C.R.E.S.C.E.R.: sete dimensões para <em>crescer</em> como líder.</h2>
-      <p class="sub">Uma jornada em sete passos. Passe o mouse (ou toque) em cada letra para ver a ideia por trás dela.</p>
-      <div class="method__detail" id="mDetail" aria-live="polite">
-        <b id="mTitle">Consciência</b>
-        <p id="mText">Saber quem você é como líder antes de tentar liderar os outros: crenças, gatilhos e o impacto que você causa sem perceber.</p>
-      </div>
-    </div>
-    <div class="orbit reveal" id="orbit" role="list" aria-label="As sete dimensões do método C.R.E.S.C.E.R.">
-      <svg class="orbit__tree" viewBox="0 0 400 400" aria-hidden="true">
-        <defs>
-          <radialGradient id="canopy" cx="50%" cy="36%" r="68%">
-            <stop offset="0%" stop-color="#4a8560"/><stop offset="55%" stop-color="#2e5d43"/><stop offset="100%" stop-color="#1e4230"/>
-          </radialGradient>
-          <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="#5a3d22"/><stop offset="50%" stop-color="#7a5530"/><stop offset="100%" stop-color="#4c3319"/>
-          </linearGradient>
-        </defs>
-        <path d="M186 400 C192 338 196 288 200 246 C204 288 208 338 214 400 Z" fill="url(#trunk)"/>
-        <path d="M200 278 C168 250 136 236 100 230 M200 262 C232 234 264 220 300 214 M200 246 C180 222 160 208 136 198 M200 246 C220 222 240 208 264 198" stroke="#6b4a2a" stroke-width="6" fill="none" stroke-linecap="round"/>
-        <g fill="url(#canopy)">
-          <circle cx="200" cy="150" r="98"/><circle cx="122" cy="120" r="58"/><circle cx="278" cy="120" r="58"/>
-          <circle cx="104" cy="176" r="48"/><circle cx="296" cy="176" r="48"/><circle cx="200" cy="88" r="56"/>
-          <circle cx="146" cy="206" r="46"/><circle cx="254" cy="206" r="46"/>
-        </g>
-        <g fill="#d9b45c" opacity=".9">
-          <circle cx="148" cy="96" r="3.2"/><circle cx="244" cy="80" r="2.8"/><circle cx="286" cy="146" r="3.2"/>
-          <circle cx="114" cy="158" r="2.8"/><circle cx="200" cy="60" r="3.2"/><circle cx="166" cy="222" r="2.6"/>
-          <circle cx="246" cy="216" r="2.6"/><circle cx="88" cy="200" r="2.4"/><circle cx="314" cy="198" r="2.4"/>
-        </g>
-      </svg>
-      <div class="orbit__ring" aria-hidden="true"></div>
-      <div class="orbit__core" aria-hidden="true"><span>O Líder<br>que Você<br><em>Já É</em></span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ AUTOR ============ -->
-<section class="sec sec--alt" id="autor">
-  <div class="wrap author">
-    <figure class="author__photo reveal">
-      <img id="authorImg" alt="Chris de Paula, autor do livro O Líder que Você Já É" width="480" height="600" loading="lazy" onerror="this.parentNode.classList.add('no-photo');this.remove()">
-      <figcaption>Chris de Paula</figcaption>
-    </figure>
-    <div class="author__copy reveal">
-      <p class="eyebrow">A história por trás do livro</p>
-      <h2>De um bairro simples na Zona Norte de SP a <em>mais de 30 anos</em> em vendas.</h2>
-      <p>Filho de pai caminhoneiro e de mãe dona de casa, Chris de Paula começou a trabalhar aos 15 anos. Pouco a pouco, juntou dinheiro para comprar uma TV colorida e um Super Nintendo para o irmão mais novo.</p>
-      <blockquote>
-        “O que você fez pelo seu irmão hoje, eu nunca poderia fazer.”
-        <cite>— as palavras do pai, emocionado</cite>
-      </blockquote>
-      <p>Foi ali que ele descobriu o que sustenta todo o seu trabalho: <strong>liderar é cuidar e fazer pessoas crescerem.</strong> Dessa convicção, somada a três décadas de vendas, gestão de contas e de times, nasceu o Método C.R.E.S.C.E.R.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ OFERTA ============ -->
-<section class="sec" id="edicoes">
-  <div class="wrap">
-    <div class="sec__head sec__head--c reveal">
-      <p class="eyebrow">Edições</p>
-      <h2>Escolha como você quer <em>começar sua jornada</em> hoje.</h2>
-    </div>
-
-    <div class="offers">
-      <!-- PT -->
-      <article class="offer offer--hot reveal" id="edicao-pt">
-        <span class="offer__flag">Mais escolhido</span>
-        <p class="offer__badge">Oferta relâmpago · Acesso imediato</p>
-        <img class="offer__cover" src="assets/capa-pt.jpg" width="200" height="300" loading="lazy" alt="Capa do e-book em português">
-        <h3>E-book <em>O Líder que Você Já É</em> <small>(PT-BR)</small></h3>
-        <p class="price"><s data-price-from></s><b data-price></b><small>à vista ou no cartão</small></p>
-        <ul class="ticks">
-          <li>Livro digital completo — PDF/EPUB para celular, tablet ou Kindle</li>
-          <li><b>Bônus 1:</b> Checklist prático das 7 dimensões do Método C.R.E.S.C.E.R.</li>
-          <li><b>Bônus 2:</b> Guia de bolso para conversas difíceis (baseado em PNL)</li>
-          <li>Garantia incondicional de 7 dias</li>
-        </ul>
-        <a class="btn btn--gold btn--block" data-link="LINK_PT" target="_blank" rel="noopener">Comprar e-book agora <i aria-hidden="true">↗</i></a>
-        <p class="offer__safe">Pagamento seguro pela Greenn</p>
-      </article>
-
-      <!-- EN -->
-<article class="offer reveal" id="edicao-en">
-  <p class="offer__badge">English edition</p>
-
-  <img class="offer__cover" src="assets/capa-en.jpg" width="200" height="300" loading="lazy" alt="Cover of the English edition, The Leader You Already Are">
-
-  <h3>The Leader You Already Are <small>(English)</small></h3>
-
-  <p class="price"><b>R$ 24,90</b><small>à vista ou no cartão</small></p>
-
-  <ul class="ticks">
-    <li>Os mesmos 14 capítulos, ferramentas e exercícios — em inglês</li>
-    <li><strong>Bonus 1:</strong> Practical Checklist of the 7 Dimensions of the C.R.E.S.C.E.R. Method</li>
-    <li><strong>Bonus 2:</strong> Pocket Guide for Difficult Conversations</li>
-    <li>Para líderes globais e para o inglês corporativo</li>
-    <li>Garantia incondicional de 7 dias</li>
-  </ul>
-
-  <a class="btn btn--line btn--block" data-link="LINK_EN" target="_blank" rel="noopener">Get the English edition <i aria-hidden="true">↗</i></a>
-
-  <p class="offer__safe">Secure checkout by Greenn</p>
-</article>
-
-     <!-- Impresso -->
-      <article class="offer reveal" id="edicao-print">
-        <p class="offer__badge">Edição impressa</p>
-        
-        <div style="margin: 1.25rem auto; text-align: left;">
-  <img
-    src="./assets/capa-pt.jpg"
-    alt="Livro Físico O Líder que Você Já É — Edição Impressa"
-    loading="lazy"
-    style="width: 145px; height: auto; margin: 0 auto; border-radius: 2px 6px 6px 2px; box-shadow: -6px 8px 18px rgba(0,0,0,0.28), inset 4px 0 8px rgba(255,255,255,0.25);"
-  />
-</div>
-        <h3>Livro físico <small>(papel)</small></h3>
-        <p class="price"><b>R$ 112,14</b><small>à vista ou no cartão</small></p>
-        <p class="offer__sub">Prefere sublinhar, fazer anotações e ter o livro na estante?</p>
-        <ul class="ticks">
-          <li>Edição impressa, com entrega em todo o Brasil</li>
-          <li>Para sublinhar, anotar e consultar sempre</li>
-          <li>Ótima opção para presentear um líder ou um aspirante</li>
-        </ul>
-        <a class="btn btn--line btn--block" data-link="LINK_PRINT" target="_blank" rel="noopener">Comprar livro físico na Uiclap <i aria-hidden="true">↗</i></a>
-        <p class="offer__safe">Impressão e envio pela Uiclap</p>
+      <article class="ed reveal">
+        <span class="tag">Livro impresso</span>
+        <img src="assets/capa-pt.jpg" alt="Capa do livro impresso">
+        <h3>Edição física</h3>
+        <p>O livro impresso para a sua mesa — e para presentear quem acabou de assumir uma equipe.</p>
+        <div class="price"><b>R$ 112,14</b><small>frete e prazo calculados no checkout</small></div>
+        <a class="btn btn-line" href="#" data-link="LINK_PRINT" target="_blank" rel="noopener">Pedir o impresso</a>
       </article>
     </div>
+    <p class="guarantee reveal">🛡️ <span><b>Garantia incondicional de 7 dias</b> no e-book: se a leitura não transformar sua visão de liderança, devolvemos 100% do valor.</span></p>
   </div>
 </section>
 
-<!-- ============ GARANTIA ============ -->
-<section class="sec sec--alt guarantee-sec">
-  <div class="wrap guarantee reveal">
-    <div class="seal" aria-hidden="true">
-      <svg viewBox="0 0 200 200">
-        <defs><path id="circ" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs>
-        <circle cx="100" cy="100" r="96" class="seal__o"/><circle cx="100" cy="100" r="64" class="seal__i"/>
-        <text class="seal__t"><textPath href="#circ" startOffset="0">GARANTIA INCONDICIONAL • RISCO ZERO • GARANTIA INCONDICIONAL • RISCO ZERO •</textPath></text>
-      </svg>
-      <span class="seal__n"><b>7</b>dias</span>
-    </div>
-    <div>
-      <p class="eyebrow">Risco zero</p>
-      <h2>Leia, aplique as ferramentas. Se não transformar sua visão de liderança, <em>devolvemos 100%</em>.</h2>
-      <p>Você tem 7 dias para ler o livro e testar o que aprendeu. Se sentir que a leitura não mudou a sua forma de enxergar a liderança, basta pedir o reembolso integral — sem perguntas.</p>
-    </div>
+<section class="chapter" id="capitulo">
+  <img class="bg" src="assets/hero-arvore.webp" alt="" aria-hidden="true">
+  <div class="shade"></div>
+  <div class="wrap reveal">
+    <p class="eyebrow">Amostra gratuita</p>
+    <h2>Leia o <em>Capítulo 1</em> grátis, sem compromisso.</h2>
+    <p>Sinta o tom do livro e comece a enxergar sua equipe com outros olhos — em português ou inglês, direto no seu e-mail.</p>
+    <p style="margin-top:2rem"><button type="button" class="btn btn-gold" data-open-lead>Receber o Capítulo 1 grátis</button></p>
   </div>
 </section>
 
-<!-- ============ ISCA ============ -->
-<section class="sec bait">
-  <div class="wrap bait__in reveal">
-    <div>
-      <p class="eyebrow">Ainda na dúvida?</p>
-      <h2>Leia o <em>Capítulo 1</em> grátis, sem compromisso.</h2>
-      <p>Veja o estilo, o método e o primeiro exercício antes de decidir. Disponível em português e em inglês.</p>
-    </div>
-    <button type="button" class="btn btn--gold" data-open-lead>Baixar o capítulo grátis <i aria-hidden="true">↓</i></button>
-  </div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section class="sec" id="faq">
-  <div class="wrap faq">
-    <div class="sec__head reveal">
+<section class="faq">
+  <div class="wrap" style="max-width:860px">
+    <div class="sec-head reveal">
       <p class="eyebrow">Perguntas frequentes</p>
-      <h2>Tire suas dúvidas antes de <em>decidir</em>.</h2>
+      <h2>Antes de começar</h2>
     </div>
-    <div class="faq__list reveal">
-      <details open><summary>Como recebo o e-book depois da compra?</summary><p>O pagamento é processado pela Greenn e o acesso ao e-book é liberado logo após a confirmação, com as instruções de download enviadas ao e-mail informado na compra.</p></details>
-      <details><summary>Em que formato é o livro? Funciona no celular e no Kindle?</summary><p>Você recebe o livro digital em PDF/EPUB, para ler no celular, tablet, computador ou Kindle.</p></details>
-      <details><summary>Qual a diferença entre a edição em português e a em inglês?</summary><p>O conteúdo é o mesmo: <em>O Líder que Você Já É</em> (PT-BR) e <em>The Leader You Already Are</em> (English). Só muda o idioma. A edição em inglês é ideal para líderes globais ou para treinar o inglês corporativo.</p></details>
-      <details><summary>Quais são os bônus?</summary><p>Na edição em português, você recebe o <strong>Checklist Prático das 7 Dimensões do Método C.R.E.S.C.E.R.</strong> e o <strong>Guia de Bolso para Conversas Difíceis</strong>. Na edição em inglês (<em>The Leader You Already Are</em>), você recebe ambos os materiais traduzidos: <strong>Bonus 1: Practical Checklist of the 7 Dimensions of the C.R.E.S.C.E.R. Method (15-minute weekly leadership self-assessment)</strong> e <strong>Bonus 2: Pocket Guide for Difficult Conversations (4-step framework based on Neuroscience and NLP to deliver tough feedback without triggering conflict)</strong>.</p>
-</details>
-      <details><summary>E se eu não gostar do livro?</summary><p>Você tem garantia incondicional de 7 dias. Se a leitura não transformar sua visão de liderança, devolvemos 100% do valor pago.</p></details>
-      <details><summary>Qual o prazo de entrega do livro impresso?</summary><p>A impressão e o envio são feitos pela Uiclap, com entrega em todo o Brasil. O prazo e o frete são calculados no checkout deles, de acordo com o seu CEP.</p></details>
-      <details><summary>Preciso ser gestor para aproveitar o livro?</summary><p>Não. O livro é para quem lidera ou está prestes a liderar — com ou sem cargo. A ideia central é que o líder que você precisa ser já existe em você.</p></details>
-    </div>
+    <details class="reveal"><summary>Para quem é este livro?</summary><p>Para quem foi promovido a líder — ou quer se preparar para isso — e percebeu que executar bem não basta: agora o resultado vem de desenvolver pessoas.</p></details>
+    <details class="reveal"><summary>Quais são os bônus?</summary><p>Na edição em português: o <strong>Checklist Prático das 7 Dimensões do Método C.R.E.S.C.E.R.</strong> e o <strong>Guia de Bolso para Conversas Difíceis</strong>. Na edição em inglês, ambos vêm traduzidos.</p></details>
+    <details class="reveal"><summary>E se eu não gostar do livro?</summary><p>Você tem garantia incondicional de 7 dias no e-book. Se a leitura não transformar sua visão de liderança, devolvemos 100% do valor pago.</p></details>
+    <details class="reveal"><summary>Como recebo o Capítulo 1 grátis?</summary><p>É só se cadastrar no site: você recebe o PDF do primeiro capítulo no e-mail, em português ou inglês, sem compromisso.</p></details>
   </div>
 </section>
 
-</main>
-
-<!-- ============ RODAPÉ ============ -->
-<footer class="foot">
-  <div class="wrap foot__in">
-    <div>
-      <p class="foot__brand">O Líder Que Você Já É</p>
-      <p class="foot__small">© <span id="year">2026</span> oliderquevocejae.com.br</p>
-    </div>
-    <nav class="foot__links" aria-label="Rodapé">
-      <a id="instagram" class="foot__social" href="#" target="_blank" rel="noopener" aria-label="Instagram" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a>
-      <a id="tiktok" class="foot__social" href="#" target="_blank" rel="noopener" aria-label="TikTok" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.2 2.7-3V3h3.1Z"/></svg></a>
-      <a id="facebook" class="foot__social" href="#" target="_blank" rel="noopener" aria-label="Facebook" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.6-.1-1.4-.2-2.2-.2-2.2 0-3.7 1.3-3.7 3.8V11H8v3h2.5v7h3Z"/></svg></a>
-      <a id="linkedin" class="foot__social" href="#" target="_blank" rel="noopener" aria-label="LinkedIn" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg></a>
-      <a href="privacidade.html">Política de privacidade</a>
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#topo"><small>O método C.R.E.S.C.E.R.</small>O Líder que Você Já É</a>
+    <nav class="social" aria-label="Redes sociais">
+      <a id="instagram" href="https://www.instagram.com/oliderquevocejae" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a>
+      <a id="tiktok" href="https://www.tiktok.com/@chris.de.paula53" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.2 2.7-3V3h3.1Z"/></svg></a>
+      <a id="facebook" href="https://www.facebook.com/profile.php?id=61597713266683" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.6-.1-1.4-.2-2.2-.2-2.2 0-3.7 1.3-3.7 3.8V11H8v3h2.5v7h3Z"/></svg></a>
+      <a id="linkedin" href="https://www.linkedin.com/in/chrisdepaula" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg></a>
     </nav>
+    <small>© <span id="year"></span> Chris de Paula · O Líder que Você Já É · Todos os direitos reservados · <a href="privacidade.html">Política de Privacidade</a></small>
   </div>
 </footer>
 
-<a id="wa" class="wa" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" hidden>
-  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.600L3 29l6.600-1.700A13 13 0 1 0 16 3Zm0 23.600a10.600 10.600 0 0 1-5.400-1.500l-.4-.2-3.900 1 1-3.800-.3-.4A10.600 10.600 0 1 1 16 26.600Zm5.800-7.900c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.600 8.600 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700c0 1.600 1.200 3.200 1.300 3.400s2.300 3.500 5.600 4.900c2.100.9 2.900.9 3.900.8.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4Z"/></svg>
-</a
+<a class="wa" id="wa" href="https://wa.me/5511999042585?text=Ol%C3%A1%2C%20Chris!%20Vim%20pela%20p%C3%A1gina%20do%20livro%20O%20L%C3%ADder%20que%20Voc%C3%AA%20J%C3%A1%20%C3%89." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+</a>
 
-
-<!-- ============ MODAL DA ISCA ============ -->
 <dialog id="leadDlg" class="dlg" aria-labelledby="dlgTitle">
   <button type="button" class="dlg__x" data-close aria-label="Fechar">×</button>
 
@@ -414,8 +247,89 @@
     </div>
   </div>
 </dialog>
-
 <script src="config.js"></script>
 <script src="main.js"></script>
+<script>
+(function(){
+  "use strict";
+  var DIM=[
+    ["C","Consciência","Saber quem você é como líder antes de tentar liderar os outros: crenças, gatilhos e o impacto que você causa sem perceber.",50,7],
+    ["R","Relação","Construir vínculos reais com cada pessoa: rapport, escuta e a coragem de se aproximar em vez de apenas cobrar.",79,20],
+    ["E","Engajamento","Despertar energia e propósito no time, para que as pessoas entreguem porque querem, e não só porque precisam.",87,50],
+    ["S","Sincronicidade","Alinhar ritmo, comunicação e expectativas, para que o time se mova junto e no mesmo sentido.",74,80],
+    ["C","Confiança","O alicerce de tudo: competência, caráter e cuidado, praticados de forma consistente (o Triângulo da Confiança).",40,90],
+    ["E","Evolução","Desenvolver pessoas e a si mesmo continuamente, com feedback, mentoria e delegação que fazem crescer.",16,72],
+    ["R","Resultado","Entregar metas de forma sustentável, com pessoas fortalecidas e não esgotadas.",17,30]
+  ];
+  var stage=document.getElementById("treeStage"),card=document.getElementById("methodCard"),
+      inner=document.getElementById("methodInner"),step=document.getElementById("mStep"),
+      title=document.getElementById("mTitle"),text=document.getElementById("mText"),
+      dots=document.getElementById("mDots"),acro=document.getElementById("acronym"),cur=0,nodes=[];
+  DIM.forEach(function(d,i){
+    var b=document.createElement("button");
+    b.type="button";b.className="node";b.style.left=d[3]+"%";b.style.top=d[4]+"%";
+    b.setAttribute("aria-label",d[0]+" — "+d[1]);
+    b.innerHTML='<span class="dot">'+d[0]+'</span><span class="word">'+d[1]+'</span>';
+    b.addEventListener("click",function(){show(i);});
+    b.addEventListener("mouseenter",function(){show(i);});
+    b.addEventListener("focus",function(){show(i);});
+    stage.appendChild(b);nodes.push(b);
+    var db=document.createElement("button");
+    db.type="button";db.setAttribute("aria-label","Ir para "+d[1]);db.innerHTML="<i></i>";
+    db.addEventListener("click",function(){show(i);});
+    dots.appendChild(db);
+    var s=document.createElement("span");s.textContent=d[0];acro.appendChild(s);
+  });
+  function show(i){
+    cur=(i+DIM.length)%DIM.length;
+    var d=DIM[cur];
+    nodes.forEach(function(n,j){n.classList.toggle("on",j===cur);});
+    Array.prototype.forEach.call(dots.children,function(n,j){n.classList.toggle("on",j===cur);});
+    Array.prototype.forEach.call(acro.children,function(n,j){n.classList.toggle("on",j===cur);});
+    card.setAttribute("data-letter",d[0]);
+    step.textContent="Dimensão "+(cur+1)+" de 7 · "+d[0];
+    title.textContent=d[1];text.textContent=d[2];
+    inner.classList.remove("fade");void inner.offsetWidth;inner.classList.add("fade");
+  }
+  document.getElementById("mPrev").addEventListener("click",function(){show(cur-1);});
+  document.getElementById("mNext").addEventListener("click",function(){show(cur+1);});
+  show(0);
+
+  /* marquee */
+  var words=DIM.map(function(d){return d[1];});
+  var track=document.getElementById("marquee"),html="";
+  for(var r=0;r<4;r++)words.forEach(function(w){html+="<span>"+w+"</span>";});
+  track.innerHTML=html;
+
+  /* falling leaves in hero */
+  var hero=document.querySelector(".hero"),calm=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(!calm){for(var k=0;k<14;k++){var l=document.createElement("i");l.className="leaf";
+    l.style.left=(Math.random()*100)+"%";l.style.top="-4vh";
+    l.style.animationDuration=(9+Math.random()*10)+"s";l.style.animationDelay=(-Math.random()*14)+"s";
+    var sz=6+Math.random()*8;l.style.width=sz+"px";l.style.height=sz+"px";hero.appendChild(l);}}
+
+  /* hero parallax */
+  var img=document.getElementById("heroImg"),ticking=false;
+  function par(){var y=window.scrollY;if(y<window.innerHeight*1.2)img.style.transform="translateY("+(y*.22)+"px) scale(1.02)";ticking=false;}
+  if(!calm)window.addEventListener("scroll",function(){if(!ticking){ticking=true;requestAnimationFrame(par);}},{passive:true});
+
+  /* reveal on scroll */
+  var items=document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window&&!calm){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.12});
+    items.forEach(function(el){io.observe(el);});
+  }else{items.forEach(function(el){el.classList.add("in");});}
+
+  /* book tilt */
+  var stageB=document.getElementById("bookStage"),obj=document.getElementById("bookObj");
+  if(window.matchMedia("(hover:hover) and (pointer:fine)").matches&&!calm){
+    stageB.addEventListener("mousemove",function(e){var r=stageB.getBoundingClientRect(),
+      x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      obj.style.transform="rotateY("+(-18+x*26)+"deg) rotateX("+(3-y*14)+"deg)";});
+    stageB.addEventListener("mouseleave",function(){obj.style.transform="";});
+  }
+  document.getElementById("year").textContent=new Date().getFullYear();
+})();
+</script>
 </body>
 </html>

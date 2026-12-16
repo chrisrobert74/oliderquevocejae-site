@@ -30,11 +30,6 @@
   }
   tick(); setInterval(tick, 1000);
 
-  /* ---------- navegação ao rolar ---------- */
-  var nav = $("#nav");
-  function onScroll() { nav.classList.toggle("is-stuck", window.scrollY > 40); }
-  onScroll(); window.addEventListener("scroll", onScroll, { passive: true });
-
   /* ---------- troca PT | EN ---------- */
   $("#goEN").addEventListener("click", function () {
     var card = $("#edicao-en"); card.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -49,50 +44,6 @@
     }, { threshold: .12, rootMargin: "0px 0px -6% 0px" });
     items.forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 70 + "ms"; io.observe(el); });
   } else { items.forEach(function (el) { el.classList.add("is-in"); }); }
-
-  /* ---------- livro 3D acompanha o mouse ---------- */
-  var tilt = $("[data-tilt]"), obj = $(".book__obj");
-  var fine = window.matchMedia("(hover:hover) and (pointer:fine)").matches;
-  var calm = window.matchMedia("(prefers-reduced-motion:reduce)").matches;
-  if (tilt && fine && !calm) {
-    tilt.addEventListener("mousemove", function (e) {
-      var r = tilt.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-      obj.style.transform = "rotateY(" + (-24 + x * 22) + "deg) rotateX(" + (4 - y * 14) + "deg)";
-    });
-    tilt.addEventListener("mouseleave", function () { obj.style.transform = ""; });
-  }
-
-  /* ---------- brilho nos cards de pilares ---------- */
-  $$(".pillar").forEach(function (p) {
-    p.addEventListener("mousemove", function (e) {
-      var r = p.getBoundingClientRect(); p.style.setProperty("--mx", (e.clientX - r.left) + "px"); p.style.setProperty("--my", (e.clientY - r.top) + "px");
-    });
-  });
-
-  /* ---------- método C.R.E.S.C.E.R. ---------- */
-  var DIM = [
-    ["C", "Consciência", "Saber quem você é como líder antes de tentar liderar os outros: crenças, gatilhos e o impacto que você causa sem perceber."],
-    ["R", "Relação", "Construir vínculos reais com cada pessoa: rapport, escuta e a coragem de se aproximar em vez de apenas cobrar."],
-    ["E", "Engajamento", "Despertar energia e propósito no time, para que as pessoas entreguem porque querem, e não só porque precisam."],
-    ["S", "Sincronicidade", "Alinhar ritmo, comunicação e expectativas, para que o time se mova junto e no mesmo sentido."],
-    ["C", "Confiança", "O alicerce de tudo: competência, caráter e cuidado, praticados de forma consistente (o Triângulo da Confiança)."],
-    ["E", "Evolução", "Desenvolver pessoas e a si mesmo continuamente, com feedback, mentoria e delegação que fazem crescer."],
-    ["R", "Resultado", "Entregar metas de forma sustentável, com pessoas fortalecidas e não esgotadas."]
-  ];
-  var orbit = $("#orbit"), mT = $("#mTitle"), mX = $("#mText"), nodes = [];
-  DIM.forEach(function (d, i) {
-    var b = document.createElement("button");
-    b.type = "button"; b.className = "node"; b.setAttribute("role", "listitem");
-    b.style.setProperty("--a", (i * 360 / 7) + "deg");
-    b.innerHTML = d[0] + "<small>" + d[1] + "</small>";
-    b.setAttribute("aria-label", d[1]);
-    function show() { nodes.forEach(function (n) { n.classList.remove("is-on"); }); b.classList.add("is-on"); mT.textContent = d[1]; mX.textContent = d[2]; }
-    b.addEventListener("mouseenter", show); b.addEventListener("focus", show); b.addEventListener("click", show);
-    orbit.appendChild(b); nodes.push(b);
-  });
-  nodes[0].classList.add("is-on");
-  function sizeOrbit() { orbit.style.setProperty("--rad", (orbit.clientWidth * .39) + "px"); }
-  sizeOrbit(); window.addEventListener("resize", sizeOrbit);
 
   /* ---------- modal da isca (captura de leads) ---------- */
   var dlg = $("#leadDlg"), form = $("#leadForm form"), errEl = $("#leadErr"), btn = $("#leadBtn");
