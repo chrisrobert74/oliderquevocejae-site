@@ -15,6 +15,9 @@ window.SITE = {
   WHATSAPP_MSG: "Olá, Chris! Vim pela página do livro O Líder que Você Já É.",
   CONTACT_EMAIL: "chrisdepaula74@gmail.com",     /* e-mail para pedidos de privacidade (LGPD) */
   LINKEDIN: "https://www.linkedin.com/in/chrisdepaula",          /* URL do seu perfil */
+  INSTAGRAM: "https://www.instagram.com/oliderquevocejae",
+  TIKTOK: "https://www.tiktok.com/@chris.de.paula53",
+  FACEBOOK: "https://www.facebook.com/profile.php?id=61597713266683",
 
   /* Foto do autor (mesma URL do projeto original) */
   AUTHOR_PHOTO: "https://storage.googleapis.com/images.uiclap.com/bio/402781.jpg",

@@ -14,7 +14,7 @@
   $$("[data-price]").forEach(function (e) { e.textContent = S.PRICE || ""; });
   $$("[data-price-from]").forEach(function (e) { e.textContent = S.PRICE_FROM || ""; });
   var img = $("#authorImg"); if (img && S.AUTHOR_PHOTO) img.src = S.AUTHOR_PHOTO;
-  if (S.LINKEDIN) { var li = $("#linkedin"); li.href = S.LINKEDIN; li.hidden = false; }
+  [["INSTAGRAM","#instagram"],["TIKTOK","#tiktok"],["FACEBOOK","#facebook"],["LINKEDIN","#linkedin"]].forEach(function(pair){ if (S[pair[0]]) { var el = $(pair[1]); if (el) { el.href = S[pair[0]]; el.hidden = false; } } });
   if (S.WHATSAPP) { var wa = $("#wa"); wa.href = "https://wa.me/" + S.WHATSAPP + "?text=" + encodeURIComponent(S.WHATSAPP_MSG || ""); wa.hidden = false; }
   $("#year").textContent = new Date().getFullYear();
 
@@ -137,4 +137,17 @@
       showErr("Não conseguimos enviar agora. Tente de novo em instantes.");
     }).then(function () { btn.disabled = false; btn.textContent = "Liberar o capítulo"; });
   });
+  /* ---------- parallax suave do cabeçalho (árvore) ---------- */
+  var heroImg = $(".hero__img");
+  if (heroImg && !calm) {
+    var ticking = false;
+    window.addEventListener("scroll", function () {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(function () {
+        var y = Math.min(window.scrollY, 900);
+        heroImg.style.transform = "translateY(" + (y * .18) + "px) scale(1.04)";
+        ticking = false;
+      });
+    }, { passive: true });
+  }
 })();
