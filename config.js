@@ -23,8 +23,8 @@ window.SITE = {
   AUTHOR_PHOTO: "https://storage.googleapis.com/images.uiclap.com/bio/402781.jpg",
 
   /* Isca: PDFs do Capítulo 1 (mesmos do projeto original) */
-  SAMPLE_PT: "https://qtpeqmeovvhdfmkxuith.supabase.co/storage/v1/object/public/ebooks/capitulo-1-o-lider-que-voce-ja-e.pdf",
-  SAMPLE_EN: "https://qtpeqmeovvhdfmkxuith.supabase.co/storage/v1/object/public/ebooks/chapter-1-the-leader-you-already-are.pdf",
+  SAMPLE_PT: "assets/amostra-capitulo1-pt.pdf",
+  SAMPLE_EN: "assets/sample-chapter1-en.pdf",
 
   /* Onde os leads são gravados (tabela sample_leads, só inserção). Chave pública (publishable). */
   SUPABASE_URL: "https://qtpeqmeovvhdfmkxuith.supabase.co",
@@ -33,5 +33,7 @@ window.SITE = {
   /* Oferta */
   PRICE: "R$ 29,90",
   PRICE_FROM: "R$ 67,90",
+  AFFILIATE_PT: "https://adm.greenn.com.br/recrutamento/f2Cd8JrYz1/?p_id=208690",
+  AFFILIATE_EN: "https://adm.greenn.com.br/recrutamento/fNIRUWXtwZ/?p_id=209096",
   TIMER_MINUTES: 15
 };
