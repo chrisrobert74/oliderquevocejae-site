@@ -224,6 +224,14 @@ footer{background:var(--navy);color:#cdd8ea;padding:3.5rem 0 calc(2.2rem + max(e
 .dlg .check{display:flex;gap:.6rem;font-weight:400;font-size:.88rem;color:var(--muted);align-items:flex-start}
 .dlg .check input{margin-top:.25rem}
 .err{color:#c0392b;font-weight:600;margin:0}
+.field-error{color:#c0392b;font-size:.86rem;font-weight:600;line-height:1.35}
+.confirm-list{display:grid;gap:.75rem;margin:0 0 1.25rem}
+.confirm-list div{padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:12px;background:#fff}
+.confirm-list dt{color:var(--muted);font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.confirm-list dd{margin:.2rem 0 0;font-weight:700;overflow-wrap:anywhere}
+.confirm-actions{display:grid;grid-template-columns:1fr 1.35fr;gap:.7rem;margin:1rem 0}
+.confirm-actions .btn{justify-content:center}
+@media(max-width:430px){.confirm-actions{grid-template-columns:1fr}}
 .btn--gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#241a04;justify-content:center}
 .btn--line{background:transparent;color:var(--navy);border-color:var(--navy);justify-content:center}
 .btn--block{width:100%;justify-content:center}

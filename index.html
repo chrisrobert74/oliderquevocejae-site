@@ -233,8 +233,8 @@
     <p class="dlg__sub">Deixe seu contato e o download é liberado na hora.</p>
     <form novalidate>
       <label>Nome<input name="nome" autocomplete="name" required maxlength="120" placeholder="Seu nome"></label>
-      <label>E-mail<input name="email" type="email" autocomplete="email" required maxlength="255" placeholder="voce@email.com"></label>
-      <label>WhatsApp<input name="whats" type="tel" autocomplete="tel" inputmode="tel" required minlength="8" maxlength="30" placeholder="(11) 99999-9999"></label>
+      <label>E-mail<input name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" required maxlength="254" placeholder="voce@email.com" aria-describedby="emailErr"><small class="field-error" id="emailErr" hidden></small></label>
+      <label>WhatsApp<input name="whats" type="tel" autocomplete="tel" inputmode="tel" required minlength="10" maxlength="30" placeholder="(11) 99999-9999" aria-describedby="whatsErr"><small class="field-error" id="whatsErr" hidden></small></label>
       <fieldset>
         <legend>Idioma da amostra</legend>
         <div class="seg">
@@ -248,6 +248,24 @@
       <button type="submit" class="btn btn--gold btn--block" id="leadBtn">Liberar o capítulo</button>
       <p class="dlg__note">Seus dados ficam só com o autor. Nada de spam.</p>
     </form>
+  </div>
+
+  <div id="leadConfirm" hidden>
+    <p class="eyebrow">Confira seus dados</p>
+    <h2>Está tudo certo?</h2>
+    <p class="dlg__sub">Confira o e-mail e o WhatsApp. O download só será liberado depois da sua confirmação.</p>
+    <dl class="confirm-list">
+      <div><dt>Nome</dt><dd id="confirmNome"></dd></div>
+      <div><dt>E-mail</dt><dd id="confirmEmail"></dd></div>
+      <div><dt>WhatsApp</dt><dd id="confirmWhats"></dd></div>
+      <div><dt>Idioma da amostra</dt><dd id="confirmLang"></dd></div>
+    </dl>
+    <p class="err" id="confirmErr" role="alert" hidden></p>
+    <div class="confirm-actions">
+      <button type="button" class="btn btn--line" data-edit-lead>Corrigir dados</button>
+      <button type="button" class="btn btn--gold" id="confirmLeadBtn">Está certo, liberar</button>
+    </div>
+    <p class="dlg__note">Se algum número ou letra estiver errado, volte e corrija antes de liberar.</p>
   </div>
 
   <div id="leadDone" hidden>
