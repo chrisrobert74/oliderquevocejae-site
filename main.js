@@ -159,6 +159,8 @@
     if (result.ok && normalize) input.value = name === "email" ? result.value : result.display;
     return result;
   }
+  form.addEventListener("input", function () { errEl.hidden = true; });
+  form.addEventListener("change", function () { errEl.hidden = true; });
   ["email", "whats"].forEach(function (name) {
     var input = form.elements[name];
     input.addEventListener("blur", function () { if (input.value.trim()) validateContactField(name, true); });
