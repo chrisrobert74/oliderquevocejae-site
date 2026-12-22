@@ -29,6 +29,7 @@ window.SITE = {
   /* Onde os leads são gravados (tabela sample_leads, só inserção). Chave pública (publishable). */
   SUPABASE_URL: "https://qtpeqmeovvhdfmkxuith.supabase.co",
   SUPABASE_KEY: "sb_publishable_-uPHK3rkULhtVnIwlxSjcA_yuNDq62_",
+  WAITLIST_ENABLED: true,
 
   /* Oferta */
   PRICE: "R$ 29,90",

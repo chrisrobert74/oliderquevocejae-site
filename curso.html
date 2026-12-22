@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Curso O Líder que Você Já É, Método C.R.E.S.C.E.R. na prática. Entre na lista de espera e seja avisado na abertura.">
+<link rel="icon" href="favicon.ico">
+<title>Curso em breve | O Líder que Você Já É</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1f3d;--navy2:#07152c;--gold:#c9a24b;--gold2:#e8c87a;--cream:#f7f1e3;--muted:#c8cfdd;--ink:#16233c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Public Sans",system-ui,sans-serif;background:var(--navy2);color:var(--cream);line-height:1.6}
+.wrap{max-width:1120px;margin:auto;padding:0 1.25rem}
+h1,h2{font-family:"Playfair Display",serif;line-height:1.12;margin:.5rem 0 1rem}
+h1{font-size:clamp(2.4rem,7vw,4.6rem)}h2{font-size:clamp(1.9rem,5vw,3rem)}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);font-weight:700;font-size:.8rem}
+.btn{display:inline-block;background:var(--gold);color:#1a1405;font-weight:800;padding:.95rem 1.6rem;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.hero{position:relative;min-height:92svh;display:flex;flex-direction:column;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,21,44,.55),rgba(7,21,44,.35) 45%,var(--navy2))}
+.nav{position:relative;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 1.25rem;flex-wrap:wrap;width:100%}
+.brand{color:var(--cream);text-decoration:none;font-family:"Playfair Display",serif;font-weight:800}
+.brand small{display:block;font-family:"Public Sans",sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);font-size:.65rem}
+.nav nav{display:flex;gap:1.1rem;flex-wrap:wrap}.nav nav a{color:var(--cream);text-decoration:none;font-weight:600}
+.hero-body{position:relative;margin:auto;padding:4rem 1.25rem 5rem;width:100%;max-width:1120px}.hero-body>*{max-width:760px}
+.hero p.sub{font-size:1.2rem;color:#eef1f8;max-width:620px}
+.leaf{position:absolute;top:-4%;width:10px;height:14px;background:var(--gold2);border-radius:80% 0 80% 0;opacity:.7;animation:fall 11s linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(105svh) rotate(320deg)}}
+@media(prefers-reduced-motion:reduce){.leaf{animation:none;display:none}html{scroll-behavior:auto}}
+section{padding:4.5rem 0}.light{background:var(--cream);color:var(--ink)}.light .eyebrow{color:#8a6a1f}.muted{color:var(--muted)}.light .muted{color:#4c5870}
+.grid{display:grid;gap:1.25rem}.cards{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(232,200,122,.35);border-radius:18px;padding:1.4rem}
+.light .card{background:#fff;border-color:#e3d7ba}
+.ba{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:#000;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--pos,50%))}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.ba .tag{position:absolute;top:1rem;background:rgba(7,21,44,.82);padding:.35rem .8rem;border-radius:999px;font-weight:700;font-size:.85rem}
+.ba .tag.l{left:1rem}.ba .tag.r{right:1rem}
+.letters{display:flex;justify-content:space-between;gap:.25rem;max-width:760px;margin:2rem auto 1rem}
+.letters button{flex:1;aspect-ratio:1;max-width:86px;border-radius:50%;border:2px solid var(--gold);background:transparent;color:var(--gold2);font-family:"Playfair Display",serif;font-size:clamp(1.1rem,4.5vw,2rem);font-weight:800;cursor:pointer;padding:0}
+.letters button[aria-pressed="true"]{background:var(--gold);color:#1a1405}
+.method-panel{text-align:center;max-width:680px;margin:auto;min-height:150px}
+.modules{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.module{border:1px solid rgba(232,200,122,.35);border-radius:16px;padding:1.2rem;background:rgba(255,255,255,.05)}
+.module b{color:var(--gold2)}
+.form-card{background:#fff;color:var(--ink);border-radius:22px;padding:2rem;max-width:640px;margin:auto;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+label{display:block;font-weight:700;margin:1rem 0 .35rem}
+input[type=text],input[type=email],input[type=tel]{width:100%;padding:.85rem 1rem;border:1.5px solid #b9c0cf;border-radius:12px;font-size:1rem}
+.err{color:#b00020;font-size:.9rem;margin:.35rem 0 0}.check{display:flex;gap:.7rem;align-items:flex-start;font-weight:500;margin-top:1.2rem}
+.check input{margin-top:.35rem;width:20px;height:20px;flex:none}
+.success{background:#eef7ee;border:1px solid #9ccc9c;border-radius:14px;padding:1rem;margin-top:1rem}
+details{border-bottom:1px solid rgba(232,200,122,.35);padding:1rem 0}summary{font-weight:800;cursor:pointer}
+.cover{max-width:340px;width:100%;border-radius:8px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.center{text-align:center}footer{padding:2.5rem 0;border-top:1px solid rgba(232,200,122,.3);color:var(--muted)}
+footer a{color:var(--gold2)}
+@media(max-width:640px){.ba{aspect-ratio:4/3}.form-card{padding:1.4rem}.nav nav{gap:.8rem;font-size:.95rem}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img class="bg" src="assets/hero-arvore.webp" alt="Equipe sob uma árvore majestosa ao nascer do sol">
+  <div class="shade"></div>
+  <span class="leaf" style="left:12%"></span><span class="leaf" style="left:34%;animation-delay:3s"></span><span class="leaf" style="left:68%;animation-delay:6s"></span><span class="leaf" style="left:86%;animation-delay:1.5s"></span>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><small>O método C.R.E.S.C.E.R.</small>O Líder que Você Já É</a>
+    <nav aria-label="Navegação principal">
+      <a href="index.html#metodo">O método</a><a href="index.html#livro">O livro</a><a href="index.html#edicoes">Edições</a><a href="curso.html" aria-current="page">Curso</a>
+    </nav>
+  </div>
+  <div class="wrap hero-body">
+    <p class="eyebrow">Curso em breve</p>
+    <h1>Você ganhou o cargo. Agora aprenda a liderar pessoas.</h1>
+    <p class="sub">Uma jornada prática de 36 aulas para sair da obediência e construir engajamento de verdade, com o Método C.R.E.S.C.E.R. aplicado na sua rotina.</p>
+    <p><a class="btn" href="#lista">Entrar na lista de espera</a></p>
+    <p class="muted">Sem compromisso. Você será avisado quando as inscrições abrirem.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">A dor de quem foi promovido</p>
+    <h2>Obediência não é engajamento</h2>
+    <div class="grid cards">
+      <article class="card"><h3>Ninguém discorda</h3><p class="muted">A reunião é silenciosa e você decide sozinho, mesmo com a equipe na sala.</p></article>
+      <article class="card"><h3>Problemas chegam tarde</h3><p class="muted">O erro só aparece quando já explodiu, porque falar cedo parece arriscado.</p></article>
+      <article class="card"><h3>Tudo passa por você</h3><p class="muted">Sem delegação de verdade, o líder vira gargalo e a equipe para de pensar.</p></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Dois climas de equipe</p>
+    <h2>Arraste e veja a diferença</h2>
+    <div class="ba" id="ba">
+      <img src="assets/arvore-metodo.webp" alt="Equipe distante sob a árvore, clima frio de obediência">
+      <img class="after" src="assets/hero-arvore.webp" alt="Equipe engajada sob a árvore iluminada">
+      <span class="tag l">Obediência</span><span class="tag r">Engajamento</span>
+      <input type="range" min="0" max="100" value="50" aria-label="Comparar obediência e engajamento">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap center">
+    <p class="eyebrow">O Método C.R.E.S.C.E.R.</p>
+    <h2>Sete dimensões, uma jornada</h2>
+    <div class="letters" id="letters" role="group" aria-label="Dimensões do método"></div>
+    <div class="method-panel" aria-live="polite"><h3 id="mTitle"></h3><p class="muted" id="mText"></p></div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <p class="eyebrow">A jornada de Carlos</p>
+    <h2>Do crachá ao legado</h2>
+    <p class="muted" style="max-width:720px">Carlos foi promovido a coordenador pelo mérito técnico e viu a equipe se afastar. Ao longo do curso, ele troca controle por consciência, relação, confiança, escuta, delegação e resultado com humanidade, até a equipe decidir bem mesmo sem ele na sala.</p>
+    <div class="grid cards" style="margin-top:2rem">
+      <article class="card"><b>36 aulas</b><p class="muted">Vídeo aulas com história contínua, exercícios e materiais por aula.</p></article>
+      <article class="card"><b>Caderno de 112 páginas</b><p class="muted">Folhas para imprimir ou escrever no PDF, com registro prático de cada aula.</p></article>
+      <article class="card"><b>Plano de 30 dias guiado</b><p class="muted">Quatro semanas de prática para transformar conceito em rotina.</p></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Grade do curso</p>
+    <h2>O que você vai percorrer</h2>
+    <div class="modules" id="modules"></div>
+  </div>
+</section>
+
+<section id="lista" class="light">
+  <div class="wrap">
+    <div class="form-card">
+      <p class="eyebrow">Lista de espera</p>
+      <h2 style="font-size:2rem">Seja avisado na abertura</h2>
+      <p class="muted">Deixe seus dados e avisaremos quando o curso abrir. Sem spam e sem compromisso de compra.</p>
+      <form id="waitForm" novalidate>
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" type="text" autocomplete="name" required>
+        <p class="err" id="nomeErr" hidden></p>
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <p class="err" id="emailErr" hidden></p>
+        <label for="whats">WhatsApp <span class="muted">(opcional)</span></label>
+        <input id="whats" name="whats" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 9xxxx-xxxx">
+        <p class="err" id="whatsErr" hidden></p>
+        <label class="check"><input type="checkbox" id="ok" required><span>Concordo em receber o aviso de abertura do curso por e-mail e, se eu informar, por WhatsApp. Aceito a <a href="privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a> e posso cancelar quando quiser.</span></label>
+        <p class="err" id="formErr" hidden></p>
+        <p style="margin-top:1.4rem"><button class="btn" type="submit" id="submitBtn">Quero entrar na lista</button></p>
+        <div class="success" id="success" hidden></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:820px">
+    <p class="eyebrow">Perguntas frequentes</p>
+    <h2>Antes de entrar na lista</h2>
+    <details><summary>O curso já está à venda?</summary><p class="muted">Ainda não. Estamos finalizando a produção e a lista de espera garante o aviso na abertura.</p></details>
+    <details><summary>Preciso ter lido o livro?</summary><p class="muted">Não. O curso é uma jornada prática paralela ao livro, com exercícios e caminho próprios.</p></details>
+    <details><summary>Entrar na lista me obriga a comprar?</summary><p class="muted">Não. É só um aviso de abertura, sem compromisso.</p></details>
+  </div>
+</section>
+
+<section class="center">
+  <div class="wrap">
+    <img class="cover" src="assets/capa-pt.jpg" alt="Capa do livro O Líder que Você Já É, de Chris de Paula">
+    <h2 style="margin-top:2rem">O líder que você procura já mora em você.</h2>
+    <p><a class="btn" href="#lista">Entrar na lista de espera</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span id="year"></span> Chris de Paula · O Líder que Você Já É · <a href="index.html">Voltar ao livro</a> · <a href="privacidade.html">Política de Privacidade</a></div>
+</footer>
+
+<script src="config.js"></script>
+<script>
+(function(){
+"use strict";
+document.getElementById("year").textContent=new Date().getFullYear();
+var ba=document.getElementById("ba"),range=ba.querySelector("input"),auto=true,pos=50,dir=1;
+function setPos(v){pos=Math.max(0,Math.min(100,v));ba.style.setProperty("--pos",pos+"%");range.value=pos;}
+range.addEventListener("input",function(){auto=false;setPos(+range.value);});
+["pointerdown","touchstart","keydown"].forEach(function(ev){range.addEventListener(ev,function(){auto=false;},{passive:true});});
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+  setInterval(function(){if(!auto)return;pos+=dir*.6;if(pos>78||pos<22)dir*=-1;setPos(pos);},50);
+}
+var dims=[["C","Consciência","Enxergar a si mesmo antes de tentar mudar a equipe."],["R","Relação","Construir vínculo real com cada pessoa do time."],["E","Engajamento","Trocar obediência por energia e iniciativa."],["S","Sincronicidade","Escutar o que foi dito e o que ficou em silêncio."],["C","Confiança","Competência, caráter e cuidado em mil interações."],["E","Evolução","Desenvolver pessoas até formarem novos líderes."],["R","Resultado","Entregar metas com pessoas fortalecidas, não esgotadas."]];
+var letters=document.getElementById("letters");
+dims.forEach(function(d,i){
+  var b=document.createElement("button");b.type="button";b.textContent=d[0];b.setAttribute("aria-pressed",i===0?"true":"false");b.setAttribute("aria-label",d[1]);
+  b.addEventListener("click",function(){
+    letters.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false");});
+    b.setAttribute("aria-pressed","true");
+    document.getElementById("mTitle").textContent=d[1];
+    document.getElementById("mText").textContent=d[2];
+  });
+  letters.appendChild(b);
+});
+document.getElementById("mTitle").textContent=dims[0][1];
+document.getElementById("mText").textContent=dims[0][2];
+var mods=[["Boas-vindas e mapa da jornada",2],["O Despertar do Líder",6],["A Base da Liderança Humana",6],["Como Construir Equipes Fortes",6],["Estratégia e Resultados",6],["Liderança Integral e Legado",4],["Bônus: Plano de 30 dias guiado",4],["Bônus: Caixa de ferramentas",2]];
+document.getElementById("modules").innerHTML=mods.map(function(m,i){
+  return '<article class="module"><b>'+(i<6?"Módulo "+i:"Bônus "+(i-5))+'</b><h3>'+m[0]+'</h3><p class="muted">'+m[1]+' aulas</p></article>';
+}).join("");
+
+function emailCheck(v){
+  v=(v||"").trim().toLowerCase();
+  if(!v)return{ok:false,message:"Informe seu e-mail."};
+  if(/\s/.test(v)||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)||v.indexOf("..")>-1)return{ok:false,message:"Confira o e-mail, parece faltar ou sobrar algo."};
+  var typos={"gmial.com":"gmail.com","gamil.com":"gmail.com","hotmial.com":"hotmail.com","outlok.com":"outlook.com"};
+  var dom=v.split("@")[1];
+  if(typos[dom])return{ok:false,message:"Você quis dizer "+v.split("@")[0]+"@"+typos[dom]+"?"};
+  if(/^(teste|test|exemplo)@/.test(v))return{ok:false,message:"Informe um e-mail real para receber o aviso."};
+  return{ok:true,value:v};
+}
+function whatsCheck(v){
+  var d=(v||"").replace(/\D/g,"");
+  if(!d)return{ok:true,value:""};
+  if(d.indexOf("55")===0&&d.length>11)d=d.slice(2);
+  if(d.length!==11)return{ok:false,message:"Informe o DDD e os 9 números do celular, ou deixe em branco."};
+  var ddds={"11":1,"12":1,"13":1,"14":1,"15":1,"16":1,"17":1,"18":1,"19":1,"21":1,"22":1,"24":1,"27":1,"28":1,"31":1,"32":1,"33":1,"34":1,"35":1,"37":1,"38":1,"41":1,"42":1,"43":1,"44":1,"45":1,"46":1,"47":1,"48":1,"49":1,"51":1,"53":1,"54":1,"55":1,"61":1,"62":1,"63":1,"64":1,"65":1,"66":1,"67":1,"68":1,"69":1,"71":1,"73":1,"74":1,"75":1,"77":1,"79":1,"81":1,"82":1,"83":1,"84":1,"85":1,"86":1,"87":1,"88":1,"89":1,"91":1,"92":1,"93":1,"94":1,"95":1,"96":1,"97":1,"98":1,"99":1};
+  if(!ddds[d.slice(0,2)])return{ok:false,message:"Confira o DDD do WhatsApp, ele não parece válido."};
+  if(d.charAt(2)!=="9")return{ok:false,message:"Informe um celular válido, com o 9 depois do DDD."};
+  if(/^(\d)\1+$/.test(d.slice(2)))return{ok:false,message:"Informe um WhatsApp real ou deixe em branco."};
+  return{ok:true,value:d};
+}
+function showErr(id,msg){var e=document.getElementById(id);e.textContent=msg||"";e.hidden=!msg;}
+var form=document.getElementById("waitForm");
+form.addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var nome=document.getElementById("nome").value.trim();
+  var em=emailCheck(document.getElementById("email").value);
+  var wa=whatsCheck(document.getElementById("whats").value);
+  showErr("nomeErr",nome?"":"Informe seu nome.");
+  showErr("emailErr",em.ok?"":em.message);
+  showErr("whatsErr",wa.ok?"":wa.message);
+  showErr("formErr","");
+  if(!nome||!em.ok||!wa.ok)return;
+  if(!document.getElementById("ok").checked){showErr("formErr","Marque a caixa de concordância para continuar.");return;}
+  var S=window.SITE||{};
+  var btn=document.getElementById("submitBtn");
+  if(!S.WAITLIST_ENABLED){
+    showErr("formErr","A lista ainda não está aberta nesta prévia. Nenhum dado foi enviado.");
+    return;
+  }
+  btn.disabled=true;btn.textContent="Enviando…";
+  fetch(S.SUPABASE_URL+"/rest/v1/course_waitlist",{
+    method:"POST",
+    headers:{"Content-Type":"application/json",apikey:S.SUPABASE_KEY,Authorization:"Bearer "+S.SUPABASE_KEY,Prefer:"return=minimal"},
+    body:JSON.stringify({name:nome,email:em.value,whatsapp:wa.value||null,consent:true,source:"site-curso"})
+  }).then(function(r){
+    if(r.status===409)throw new Error("dup");
+    if(!r.ok)throw new Error(r.status);
+    form.reset();
+    var s=document.getElementById("success");
+    s.textContent="Você entrou na lista de espera. Avisaremos na abertura do curso.";
+    s.hidden=false;
+  }).catch(function(e){
+    showErr("formErr",e.message==="dup"?"Este e-mail já está na lista de espera.":"Não conseguimos enviar agora. Confira sua conexão e tente de novo.");
+  }).then(function(){btn.disabled=false;btn.textContent="Quero entrar na lista";});
+});
+})();
+</script>
+</body>
+</html>
