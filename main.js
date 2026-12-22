@@ -30,11 +30,6 @@
   }
   tick(); setInterval(tick, 1000);
 
-  /* ---------- troca PT | EN ---------- */
-  $("#goEN").addEventListener("click", function () {
-    var card = $("#edicao-en"); card.scrollIntoView({ behavior: "smooth", block: "center" });
-    card.classList.remove("is-flash"); void card.offsetWidth; card.classList.add("is-flash");
-  });
 
   /* ---------- revelar ao rolar ---------- */
   var items = $$(".reveal");
